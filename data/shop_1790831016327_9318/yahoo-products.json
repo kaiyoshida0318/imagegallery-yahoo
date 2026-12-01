@@ -2,17 +2,17 @@
  "version": 1,
  "shopId": "shop_1790831016327_9318",
  "sellerId": "yukaiya",
- "fetchedAt": "2026-12-01T02:15:56.459Z",
+ "fetchedAt": "2026-12-01T06:26:21.604Z",
  "api": "ShoppingWebService V3 itemSearch",
  "method": "seller_id のみ",
- "totalAvailable": 366,
- "count": 366,
+ "totalAvailable": 374,
+ "count": 374,
  "skipped": 0,
  "truncated": false,
  "requests": 10,
  "topImages": {
-  "downloaded": 2,
-  "reused": 364,
+  "downloaded": 8,
+  "reused": 366,
   "failed": 0
  },
  "items": [
@@ -2105,6 +2105,142 @@
     "sha": "dab523d8c2a2c6428cf55ba8b6c7bdf633d3783a",
     "size": 43141,
     "imageId": "yukaiya_foot-25-06"
+   }
+  },
+  {
+   "imageId": "yukaiya_gar-25-01",
+   "code": "gar-25-01",
+   "name": "GARMIN ガーミン ベルト 交換 バンド スマートウォッチ シリコン ForeAthlete 735 XTJ 630J 620J 235J 230J 220J フォアアスリート フォアランナー スポーツ",
+   "price": 880,
+   "url": "https://store.shopping.yahoo.co.jp/yukaiya/gar-25-01.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/yukaiya_gar-25-01",
+   "yahooId": "yukaiya_gar-25-01",
+   "inStock": true,
+   "top": {
+    "key": "yukaiya_gar-25-01",
+    "path": "data/shop_1790831016327_9318/yahoo-top/gar-25-01.jpg",
+    "sha": "c480a6103c16fc9f58c48058660489b36e7f62ed",
+    "size": 55598,
+    "imageId": "yukaiya_gar-25-01"
+   }
+  },
+  {
+   "imageId": "yukaiya_gar-25-01-cab",
+   "code": "gar-25-01-cab",
+   "name": "GARMIN ガーミン ベルト 交換 バンド スマートウォッチ シリコン ForeAthlete 735 XTJ 630J 620J 235J 230J 220J フォアアスリート フォアランナー スポーツ",
+   "price": 1380,
+   "url": "https://store.shopping.yahoo.co.jp/yukaiya/gar-25-01-cab.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/yukaiya_gar-25-01-cab",
+   "yahooId": "yukaiya_gar-25-01-cab",
+   "inStock": true,
+   "top": {
+    "key": "yukaiya_gar-25-01-cab",
+    "path": "data/shop_1790831016327_9318/yahoo-top/gar-25-01-cab.jpg",
+    "sha": "d95c91e6c7cd38d18b70ee53332396e3146c5bb1",
+    "size": 57018,
+    "imageId": "yukaiya_gar-25-01-cab"
+   }
+  },
+  {
+   "imageId": "yukaiya_gar-25-01-cab-tg",
+   "code": "gar-25-01-cab-tg",
+   "name": "GARMIN ガーミン ベルト 交換 バンド スマートウォッチ シリコン ForeAthlete 735 XTJ 630J 620J 235J 230J 220J フォアアスリート フォアランナー スポーツ",
+   "price": 1480,
+   "url": "https://store.shopping.yahoo.co.jp/yukaiya/gar-25-01-cab-tg.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/yukaiya_gar-25-01-cab-tg",
+   "yahooId": "yukaiya_gar-25-01-cab-tg",
+   "inStock": true,
+   "top": {
+    "key": "yukaiya_gar-25-01-cab-tg",
+    "path": "data/shop_1790831016327_9318/yahoo-top/gar-25-01-cab-tg.jpg",
+    "sha": "c0c3248a7e0ec13a2aeff3c9b1003301c2d874c9",
+    "size": 58567,
+    "imageId": "yukaiya_gar-25-01-cab-tg"
+   }
+  },
+  {
+   "imageId": "yukaiya_gar-25-01-tg",
+   "code": "gar-25-01-tg",
+   "name": "GARMIN ガーミン ベルト 交換 バンド スマートウォッチ シリコン ForeAthlete 735 XTJ 630J 620J 235J 230J 220J フォアアスリート フォアランナー スポーツ",
+   "price": 980,
+   "url": "https://store.shopping.yahoo.co.jp/yukaiya/gar-25-01-tg.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/yukaiya_gar-25-01-tg",
+   "yahooId": "yukaiya_gar-25-01-tg",
+   "inStock": true,
+   "top": {
+    "key": "yukaiya_gar-25-01-tg",
+    "path": "data/shop_1790831016327_9318/yahoo-top/gar-25-01-tg.jpg",
+    "sha": "5cf454fff68c38fa1d0cfaaa651b881bab8c693a",
+    "size": 57054,
+    "imageId": "yukaiya_gar-25-01-tg"
+   }
+  },
+  {
+   "imageId": "yukaiya_gar-25-02",
+   "code": "gar-25-02",
+   "name": "ARMIN ガーミン ベルト 交換 バンド スマートウォッチ シリコン vivoactive 5 Forerunner 55 645 158 165 foreathlete 230J 245 245j 245M 735 630J 620J 235J",
+   "price": 1280,
+   "url": "https://store.shopping.yahoo.co.jp/yukaiya/gar-25-02.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/yukaiya_gar-25-02",
+   "yahooId": "yukaiya_gar-25-02",
+   "inStock": true,
+   "top": {
+    "key": "yukaiya_gar-25-02",
+    "path": "data/shop_1790831016327_9318/yahoo-top/gar-25-02.jpg",
+    "sha": "52731535f00d995bf53845b0382e7ddf38876a47",
+    "size": 63394,
+    "imageId": "yukaiya_gar-25-02"
+   }
+  },
+  {
+   "imageId": "yukaiya_gar-25-02-set",
+   "code": "gar-25-02-set",
+   "name": "ARMIN ガーミン ベルト 交換 バンド スマートウォッチ シリコン vivoactive 5 Forerunner 55 645 158 165 foreathlete 230J 245 245j 245M 735 630J 620J 235J",
+   "price": 1780,
+   "url": "https://store.shopping.yahoo.co.jp/yukaiya/gar-25-02-set.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/yukaiya_gar-25-02-set",
+   "yahooId": "yukaiya_gar-25-02-set",
+   "inStock": true,
+   "top": {
+    "key": "yukaiya_gar-25-02-set",
+    "path": "data/shop_1790831016327_9318/yahoo-top/gar-25-02-set.jpg",
+    "sha": "4b0bc03f3c3d5ecfe46f5a0e8198cb5992650f5e",
+    "size": 64678,
+    "imageId": "yukaiya_gar-25-02-set"
+   }
+  },
+  {
+   "imageId": "yukaiya_gar-25-03",
+   "code": "gar-25-03",
+   "name": "Garmin Fenix 交換 ベルト バンド スマートウォッチ シリコン Fenix 7 Approach S62 ForeAthlete Forerunner 935J Fenix 6 Pro Fenix 6 Sapphire Fenix 6",
+   "price": 1380,
+   "url": "https://store.shopping.yahoo.co.jp/yukaiya/gar-25-03.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/yukaiya_gar-25-03",
+   "yahooId": "yukaiya_gar-25-03",
+   "inStock": true,
+   "top": {
+    "key": "yukaiya_gar-25-03",
+    "path": "data/shop_1790831016327_9318/yahoo-top/gar-25-03.jpg",
+    "sha": "fa4179876d7e6344696f9d47106b8096e46d2571",
+    "size": 59559,
+    "imageId": "yukaiya_gar-25-03"
+   }
+  },
+  {
+   "imageId": "yukaiya_gar-25-03-set",
+   "code": "gar-25-03-set",
+   "name": "Garmin Fenix 交換 ベルト バンド スマートウォッチ シリコン Fenix 7 Approach S62 ForeAthlete Forerunner 935J Fenix 6 Pro Fenix 6 Sapphire Fenix 6",
+   "price": 1880,
+   "url": "https://store.shopping.yahoo.co.jp/yukaiya/gar-25-03-set.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/yukaiya_gar-25-03-set",
+   "yahooId": "yukaiya_gar-25-03-set",
+   "inStock": true,
+   "top": {
+    "key": "yukaiya_gar-25-03-set",
+    "path": "data/shop_1790831016327_9318/yahoo-top/gar-25-03-set.jpg",
+    "sha": "f21d6e69792919b05f98d2e0569d81c121c7b175",
+    "size": 60687,
+    "imageId": "yukaiya_gar-25-03-set"
    }
   },
   {
