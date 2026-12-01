@@ -19775,7 +19775,8 @@
       ],
       "status": "active",
       "syncedAt": "2026-12-01T06:31:43.663Z",
-      "yahooTopSha": "d95c91e6c7cd38d18b70ee53332396e3146c5bb1"
+      "yahooTopSha": "d95c91e6c7cd38d18b70ee53332396e3146c5bb1",
+      "multi": true
     },
     {
       "id": "prod_1796106703663_5frya1",
@@ -19805,7 +19806,8 @@
       ],
       "status": "active",
       "syncedAt": "2026-12-01T06:31:43.663Z",
-      "yahooTopSha": "c0c3248a7e0ec13a2aeff3c9b1003301c2d874c9"
+      "yahooTopSha": "c0c3248a7e0ec13a2aeff3c9b1003301c2d874c9",
+      "multi": true
     },
     {
       "id": "prod_1796106703663_o81fle",
@@ -19835,7 +19837,8 @@
       ],
       "status": "active",
       "syncedAt": "2026-12-01T06:31:43.663Z",
-      "yahooTopSha": "5cf454fff68c38fa1d0cfaaa651b881bab8c693a"
+      "yahooTopSha": "5cf454fff68c38fa1d0cfaaa651b881bab8c693a",
+      "multi": true
     },
     {
       "id": "prod_1796106703663_38k2ty",
