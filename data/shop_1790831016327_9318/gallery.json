@@ -19716,6 +19716,246 @@
       "syncedAt": "2026-12-01T02:16:47.318Z",
       "yahooTopSha": "6c463101e1e62c08f3fc190fa1daa59b57272566",
       "multi": true
+    },
+    {
+      "id": "prod_1796106703663_ok6qil",
+      "itemCode": "yukaiya_gar-25-01",
+      "itemManageNumber": "gar-25-01",
+      "addedAt": "2026-12-01T06:31:43.663Z",
+      "itemNumber": "",
+      "itemUrl": "https://store.shopping.yahoo.co.jp/yukaiya/gar-25-01.html",
+      "itemName": "GARMIN ガーミン ベルト 交換 バンド スマートウォッチ シリコン ForeAthlete 735 XTJ 630J 620J 235J 230J 220J フォアアスリート フォアランナー スポーツ",
+      "itemPrice": 880,
+      "thumbUrl": "https://item-shopping.c.yimg.jp/i/g/yukaiya_gar-25-01",
+      "images": [
+        {
+          "id": "img_ytop_1796106703663_nq6yla",
+          "filename": "gar-25-01.jpg",
+          "originalName": "000_yahoo_top.jpg",
+          "path": "data/shop_1790831016327_9318/yahoo-top/gar-25-01.jpg",
+          "sha": "c480a6103c16fc9f58c48058660489b36e7f62ed",
+          "url": "https://raw.githubusercontent.com/kaiyoshida0318/imagegallery-yahoo/main/data/shop_1790831016327_9318/yahoo-top/gar-25-01.jpg?v=c480a610",
+          "size": 55598,
+          "uploadedAt": "2026-12-01T06:31:43.663Z",
+          "note": "",
+          "tags": [],
+          "tagId": "",
+          "yahooTop": true
+        }
+      ],
+      "status": "active",
+      "syncedAt": "2026-12-01T06:31:43.663Z",
+      "yahooTopSha": "c480a6103c16fc9f58c48058660489b36e7f62ed"
+    },
+    {
+      "id": "prod_1796106703663_wkt690",
+      "itemCode": "yukaiya_gar-25-01-cab",
+      "itemManageNumber": "gar-25-01-cab",
+      "addedAt": "2026-12-01T06:31:43.663Z",
+      "itemNumber": "",
+      "itemUrl": "https://store.shopping.yahoo.co.jp/yukaiya/gar-25-01-cab.html",
+      "itemName": "GARMIN ガーミン ベルト 交換 バンド スマートウォッチ シリコン ForeAthlete 735 XTJ 630J 620J 235J 230J 220J フォアアスリート フォアランナー スポーツ",
+      "itemPrice": 1380,
+      "thumbUrl": "https://item-shopping.c.yimg.jp/i/g/yukaiya_gar-25-01-cab",
+      "images": [
+        {
+          "id": "img_ytop_1796106703663_7vulbs",
+          "filename": "gar-25-01-cab.jpg",
+          "originalName": "000_yahoo_top.jpg",
+          "path": "data/shop_1790831016327_9318/yahoo-top/gar-25-01-cab.jpg",
+          "sha": "d95c91e6c7cd38d18b70ee53332396e3146c5bb1",
+          "url": "https://raw.githubusercontent.com/kaiyoshida0318/imagegallery-yahoo/main/data/shop_1790831016327_9318/yahoo-top/gar-25-01-cab.jpg?v=d95c91e6",
+          "size": 57018,
+          "uploadedAt": "2026-12-01T06:31:43.663Z",
+          "note": "",
+          "tags": [],
+          "tagId": "",
+          "yahooTop": true
+        }
+      ],
+      "status": "active",
+      "syncedAt": "2026-12-01T06:31:43.663Z",
+      "yahooTopSha": "d95c91e6c7cd38d18b70ee53332396e3146c5bb1"
+    },
+    {
+      "id": "prod_1796106703663_5frya1",
+      "itemCode": "yukaiya_gar-25-01-cab-tg",
+      "itemManageNumber": "gar-25-01-cab-tg",
+      "addedAt": "2026-12-01T06:31:43.663Z",
+      "itemNumber": "",
+      "itemUrl": "https://store.shopping.yahoo.co.jp/yukaiya/gar-25-01-cab-tg.html",
+      "itemName": "GARMIN ガーミン ベルト 交換 バンド スマートウォッチ シリコン ForeAthlete 735 XTJ 630J 620J 235J 230J 220J フォアアスリート フォアランナー スポーツ",
+      "itemPrice": 1480,
+      "thumbUrl": "https://item-shopping.c.yimg.jp/i/g/yukaiya_gar-25-01-cab-tg",
+      "images": [
+        {
+          "id": "img_ytop_1796106703663_antoly",
+          "filename": "gar-25-01-cab-tg.jpg",
+          "originalName": "000_yahoo_top.jpg",
+          "path": "data/shop_1790831016327_9318/yahoo-top/gar-25-01-cab-tg.jpg",
+          "sha": "c0c3248a7e0ec13a2aeff3c9b1003301c2d874c9",
+          "url": "https://raw.githubusercontent.com/kaiyoshida0318/imagegallery-yahoo/main/data/shop_1790831016327_9318/yahoo-top/gar-25-01-cab-tg.jpg?v=c0c3248a",
+          "size": 58567,
+          "uploadedAt": "2026-12-01T06:31:43.663Z",
+          "note": "",
+          "tags": [],
+          "tagId": "",
+          "yahooTop": true
+        }
+      ],
+      "status": "active",
+      "syncedAt": "2026-12-01T06:31:43.663Z",
+      "yahooTopSha": "c0c3248a7e0ec13a2aeff3c9b1003301c2d874c9"
+    },
+    {
+      "id": "prod_1796106703663_o81fle",
+      "itemCode": "yukaiya_gar-25-01-tg",
+      "itemManageNumber": "gar-25-01-tg",
+      "addedAt": "2026-12-01T06:31:43.663Z",
+      "itemNumber": "",
+      "itemUrl": "https://store.shopping.yahoo.co.jp/yukaiya/gar-25-01-tg.html",
+      "itemName": "GARMIN ガーミン ベルト 交換 バンド スマートウォッチ シリコン ForeAthlete 735 XTJ 630J 620J 235J 230J 220J フォアアスリート フォアランナー スポーツ",
+      "itemPrice": 980,
+      "thumbUrl": "https://item-shopping.c.yimg.jp/i/g/yukaiya_gar-25-01-tg",
+      "images": [
+        {
+          "id": "img_ytop_1796106703663_fkujm8",
+          "filename": "gar-25-01-tg.jpg",
+          "originalName": "000_yahoo_top.jpg",
+          "path": "data/shop_1790831016327_9318/yahoo-top/gar-25-01-tg.jpg",
+          "sha": "5cf454fff68c38fa1d0cfaaa651b881bab8c693a",
+          "url": "https://raw.githubusercontent.com/kaiyoshida0318/imagegallery-yahoo/main/data/shop_1790831016327_9318/yahoo-top/gar-25-01-tg.jpg?v=5cf454ff",
+          "size": 57054,
+          "uploadedAt": "2026-12-01T06:31:43.663Z",
+          "note": "",
+          "tags": [],
+          "tagId": "",
+          "yahooTop": true
+        }
+      ],
+      "status": "active",
+      "syncedAt": "2026-12-01T06:31:43.663Z",
+      "yahooTopSha": "5cf454fff68c38fa1d0cfaaa651b881bab8c693a"
+    },
+    {
+      "id": "prod_1796106703663_38k2ty",
+      "itemCode": "yukaiya_gar-25-02",
+      "itemManageNumber": "gar-25-02",
+      "addedAt": "2026-12-01T06:31:43.663Z",
+      "itemNumber": "",
+      "itemUrl": "https://store.shopping.yahoo.co.jp/yukaiya/gar-25-02.html",
+      "itemName": "ARMIN ガーミン ベルト 交換 バンド スマートウォッチ シリコン vivoactive 5 Forerunner 55 645 158 165 foreathlete 230J 245 245j 245M 735 630J 620J 235J",
+      "itemPrice": 1280,
+      "thumbUrl": "https://item-shopping.c.yimg.jp/i/g/yukaiya_gar-25-02",
+      "images": [
+        {
+          "id": "img_ytop_1796106703663_8h0y6s",
+          "filename": "gar-25-02.jpg",
+          "originalName": "000_yahoo_top.jpg",
+          "path": "data/shop_1790831016327_9318/yahoo-top/gar-25-02.jpg",
+          "sha": "52731535f00d995bf53845b0382e7ddf38876a47",
+          "url": "https://raw.githubusercontent.com/kaiyoshida0318/imagegallery-yahoo/main/data/shop_1790831016327_9318/yahoo-top/gar-25-02.jpg?v=52731535",
+          "size": 63394,
+          "uploadedAt": "2026-12-01T06:31:43.663Z",
+          "note": "",
+          "tags": [],
+          "tagId": "",
+          "yahooTop": true
+        }
+      ],
+      "status": "active",
+      "syncedAt": "2026-12-01T06:31:43.663Z",
+      "yahooTopSha": "52731535f00d995bf53845b0382e7ddf38876a47"
+    },
+    {
+      "id": "prod_1796106703663_fb9m7d",
+      "itemCode": "yukaiya_gar-25-02-set",
+      "itemManageNumber": "gar-25-02-set",
+      "addedAt": "2026-12-01T06:31:43.663Z",
+      "itemNumber": "",
+      "itemUrl": "https://store.shopping.yahoo.co.jp/yukaiya/gar-25-02-set.html",
+      "itemName": "ARMIN ガーミン ベルト 交換 バンド スマートウォッチ シリコン vivoactive 5 Forerunner 55 645 158 165 foreathlete 230J 245 245j 245M 735 630J 620J 235J",
+      "itemPrice": 1780,
+      "thumbUrl": "https://item-shopping.c.yimg.jp/i/g/yukaiya_gar-25-02-set",
+      "images": [
+        {
+          "id": "img_ytop_1796106703663_t3qrwi",
+          "filename": "gar-25-02-set.jpg",
+          "originalName": "000_yahoo_top.jpg",
+          "path": "data/shop_1790831016327_9318/yahoo-top/gar-25-02-set.jpg",
+          "sha": "4b0bc03f3c3d5ecfe46f5a0e8198cb5992650f5e",
+          "url": "https://raw.githubusercontent.com/kaiyoshida0318/imagegallery-yahoo/main/data/shop_1790831016327_9318/yahoo-top/gar-25-02-set.jpg?v=4b0bc03f",
+          "size": 64678,
+          "uploadedAt": "2026-12-01T06:31:43.663Z",
+          "note": "",
+          "tags": [],
+          "tagId": "",
+          "yahooTop": true
+        }
+      ],
+      "status": "active",
+      "syncedAt": "2026-12-01T06:31:43.663Z",
+      "yahooTopSha": "4b0bc03f3c3d5ecfe46f5a0e8198cb5992650f5e"
+    },
+    {
+      "id": "prod_1796106703663_8lvm9w",
+      "itemCode": "yukaiya_gar-25-03",
+      "itemManageNumber": "gar-25-03",
+      "addedAt": "2026-12-01T06:31:43.663Z",
+      "itemNumber": "",
+      "itemUrl": "https://store.shopping.yahoo.co.jp/yukaiya/gar-25-03.html",
+      "itemName": "Garmin Fenix 交換 ベルト バンド スマートウォッチ シリコン Fenix 7 Approach S62 ForeAthlete Forerunner 935J Fenix 6 Pro Fenix 6 Sapphire Fenix 6",
+      "itemPrice": 1380,
+      "thumbUrl": "https://item-shopping.c.yimg.jp/i/g/yukaiya_gar-25-03",
+      "images": [
+        {
+          "id": "img_ytop_1796106703663_hojvcn",
+          "filename": "gar-25-03.jpg",
+          "originalName": "000_yahoo_top.jpg",
+          "path": "data/shop_1790831016327_9318/yahoo-top/gar-25-03.jpg",
+          "sha": "fa4179876d7e6344696f9d47106b8096e46d2571",
+          "url": "https://raw.githubusercontent.com/kaiyoshida0318/imagegallery-yahoo/main/data/shop_1790831016327_9318/yahoo-top/gar-25-03.jpg?v=fa417987",
+          "size": 59559,
+          "uploadedAt": "2026-12-01T06:31:43.663Z",
+          "note": "",
+          "tags": [],
+          "tagId": "",
+          "yahooTop": true
+        }
+      ],
+      "status": "active",
+      "syncedAt": "2026-12-01T06:31:43.663Z",
+      "yahooTopSha": "fa4179876d7e6344696f9d47106b8096e46d2571"
+    },
+    {
+      "id": "prod_1796106703663_nckey2",
+      "itemCode": "yukaiya_gar-25-03-set",
+      "itemManageNumber": "gar-25-03-set",
+      "addedAt": "2026-12-01T06:31:43.663Z",
+      "itemNumber": "",
+      "itemUrl": "https://store.shopping.yahoo.co.jp/yukaiya/gar-25-03-set.html",
+      "itemName": "Garmin Fenix 交換 ベルト バンド スマートウォッチ シリコン Fenix 7 Approach S62 ForeAthlete Forerunner 935J Fenix 6 Pro Fenix 6 Sapphire Fenix 6",
+      "itemPrice": 1880,
+      "thumbUrl": "https://item-shopping.c.yimg.jp/i/g/yukaiya_gar-25-03-set",
+      "images": [
+        {
+          "id": "img_ytop_1796106703663_lurdg2",
+          "filename": "gar-25-03-set.jpg",
+          "originalName": "000_yahoo_top.jpg",
+          "path": "data/shop_1790831016327_9318/yahoo-top/gar-25-03-set.jpg",
+          "sha": "f21d6e69792919b05f98d2e0569d81c121c7b175",
+          "url": "https://raw.githubusercontent.com/kaiyoshida0318/imagegallery-yahoo/main/data/shop_1790831016327_9318/yahoo-top/gar-25-03-set.jpg?v=f21d6e69",
+          "size": 60687,
+          "uploadedAt": "2026-12-01T06:31:43.663Z",
+          "note": "",
+          "tags": [],
+          "tagId": "",
+          "yahooTop": true
+        }
+      ],
+      "status": "active",
+      "syncedAt": "2026-12-01T06:31:43.663Z",
+      "yahooTopSha": "f21d6e69792919b05f98d2e0569d81c121c7b175"
     }
   ],
   "materials": [],
