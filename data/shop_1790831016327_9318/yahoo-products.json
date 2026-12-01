@@ -2,7 +2,7 @@
  "version": 1,
  "shopId": "shop_1790831016327_9318",
  "sellerId": "yukaiya",
- "fetchedAt": "2026-12-01T06:26:21.604Z",
+ "fetchedAt": "2026-12-01T06:30:51.279Z",
  "api": "ShoppingWebService V3 itemSearch",
  "method": "seller_id のみ",
  "totalAvailable": 374,
@@ -11,8 +11,8 @@
  "truncated": false,
  "requests": 10,
  "topImages": {
-  "downloaded": 8,
-  "reused": 366,
+  "downloaded": 0,
+  "reused": 374,
   "failed": 0
  },
  "items": [
