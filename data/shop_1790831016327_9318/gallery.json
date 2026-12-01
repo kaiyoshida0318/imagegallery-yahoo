@@ -19752,7 +19752,8 @@
           "size": 582515,
           "uploadedAt": "2026-12-01T06:32:52.679Z",
           "note": "",
-          "tags": []
+          "tags": [],
+          "tagId": "tag_1790844256396_1_smzo"
         },
         {
           "id": "img_1796106774480_7s3wl9",
@@ -19776,7 +19777,8 @@
           "size": 141754,
           "uploadedAt": "2026-12-01T06:32:56.572Z",
           "note": "",
-          "tags": []
+          "tags": [],
+          "tagId": "tag_1790844256396_4_2d65"
         },
         {
           "id": "img_1796106779125_v37kyq",
@@ -20031,7 +20033,8 @@
           "size": 1917443,
           "uploadedAt": "2026-12-01T06:33:43.533Z",
           "note": "",
-          "tags": []
+          "tags": [],
+          "tagId": "tag_1790844256396_1_smzo"
         },
         {
           "id": "img_1796106825240_uytko7",
@@ -20043,7 +20046,8 @@
           "size": 246954,
           "uploadedAt": "2026-12-01T06:33:45.241Z",
           "note": "",
-          "tags": []
+          "tags": [],
+          "tagId": "tag_1790844256396_4_2d65"
         },
         {
           "id": "img_1796106827552_wqn1ve",
@@ -20102,18 +20106,6 @@
           "url": "https://raw.githubusercontent.com/kaiyoshida0318/imagegallery-yahoo/main/data/shop_1790831016327_9318/images/prod_1796106703663_38k2ty/1796106834305_tr66lj_gar-25-02-b-08.png",
           "size": 1382137,
           "uploadedAt": "2026-12-01T06:33:57.257Z",
-          "note": "",
-          "tags": []
-        },
-        {
-          "id": "img_1796106839051_jmcfpb",
-          "filename": "1796106837257_r9fzc6_gar-25-02-bre.jpg",
-          "originalName": "gar-25-02-bre.jpg",
-          "path": "data/shop_1790831016327_9318/images/prod_1796106703663_38k2ty/1796106837257_r9fzc6_gar-25-02-bre.jpg",
-          "sha": "bfa5320dd908bd111efac80b43f7c6187d49e3a9",
-          "url": "https://raw.githubusercontent.com/kaiyoshida0318/imagegallery-yahoo/main/data/shop_1790831016327_9318/images/prod_1796106703663_38k2ty/1796106837257_r9fzc6_gar-25-02-bre.jpg",
-          "size": 127108,
-          "uploadedAt": "2026-12-01T06:33:59.051Z",
           "note": "",
           "tags": []
         },
@@ -20248,7 +20240,8 @@
           "size": 442277,
           "uploadedAt": "2026-12-01T06:34:37.550Z",
           "note": "",
-          "tags": []
+          "tags": [],
+          "tagId": "tag_1790844256396_1_smzo"
         },
         {
           "id": "img_1796106879747_sltgsz",
@@ -20260,7 +20253,8 @@
           "size": 126876,
           "uploadedAt": "2026-12-01T06:34:39.747Z",
           "note": "",
-          "tags": []
+          "tags": [],
+          "tagId": "tag_1790844256396_4_2d65"
         },
         {
           "id": "img_1796106881399_q7ute2",
