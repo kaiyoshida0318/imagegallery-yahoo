@@ -2,17 +2,17 @@
  "version": 1,
  "shopId": "shop_1790831016327_9318",
  "sellerId": "yukaiya",
- "fetchedAt": "2026-11-27T02:12:05.526Z",
+ "fetchedAt": "2026-12-01T02:15:56.459Z",
  "api": "ShoppingWebService V3 itemSearch",
  "method": "seller_id のみ",
- "totalAvailable": 364,
- "count": 364,
+ "totalAvailable": 366,
+ "count": 366,
  "skipped": 0,
  "truncated": false,
  "requests": 10,
  "topImages": {
-  "downloaded": 6,
-  "reused": 358,
+  "downloaded": 2,
+  "reused": 364,
   "failed": 0
  },
  "items": [
@@ -1945,7 +1945,7 @@
    "url": "https://store.shopping.yahoo.co.jp/yukaiya/foot-23-04-1set.html",
    "image": "https://item-shopping.c.yimg.jp/i/g/yukaiya_foot-23-04-1set",
    "yahooId": "yukaiya_foot-23-04-1set",
-   "inStock": false,
+   "inStock": true,
    "top": {
     "key": "yukaiya_foot-23-04-1set",
     "path": "data/shop_1790831016327_9318/yahoo-top/foot-23-04-1set.jpg",
@@ -1962,7 +1962,7 @@
    "url": "https://store.shopping.yahoo.co.jp/yukaiya/foot-23-04-2set.html",
    "image": "https://item-shopping.c.yimg.jp/i/g/yukaiya_foot-23-04-2set",
    "yahooId": "yukaiya_foot-23-04-2set",
-   "inStock": false,
+   "inStock": true,
    "top": {
     "key": "yukaiya_foot-23-04-2set",
     "path": "data/shop_1790831016327_9318/yahoo-top/foot-23-04-2set.jpg",
@@ -1979,7 +1979,7 @@
    "url": "https://store.shopping.yahoo.co.jp/yukaiya/foot-23-04-3set.html",
    "image": "https://item-shopping.c.yimg.jp/i/g/yukaiya_foot-23-04-3set",
    "yahooId": "yukaiya_foot-23-04-3set",
-   "inStock": false,
+   "inStock": true,
    "top": {
     "key": "yukaiya_foot-23-04-3set",
     "path": "data/shop_1790831016327_9318/yahoo-top/foot-23-04-3set.jpg",
@@ -1996,7 +1996,7 @@
    "url": "https://store.shopping.yahoo.co.jp/yukaiya/foot-23-04-4set.html",
    "image": "https://item-shopping.c.yimg.jp/i/g/yukaiya_foot-23-04-4set",
    "yahooId": "yukaiya_foot-23-04-4set",
-   "inStock": false,
+   "inStock": true,
    "top": {
     "key": "yukaiya_foot-23-04-4set",
     "path": "data/shop_1790831016327_9318/yahoo-top/foot-23-04-4set.jpg",
@@ -2926,7 +2926,7 @@
   {
    "imageId": "yukaiya_mus-25-01",
    "code": "mus-25-01",
-   "name": "カポタスト カポ ワンタッチ ギター アコースティックギター 初心者 ピック ウクレレ エレキギター クラシックギター アコギ エレキ",
+   "name": "カポタスト カポ ワンタッチ ギター アコースティックギター エレキギター クラシックギター アコギ エレキ ウクレレ エレアコ ピック",
    "price": 1080,
    "url": "https://store.shopping.yahoo.co.jp/yukaiya/mus-25-01.html",
    "image": "https://item-shopping.c.yimg.jp/i/g/yukaiya_mus-25-01",
@@ -2943,7 +2943,7 @@
   {
    "imageId": "yukaiya_mus-25-01-set",
    "code": "mus-25-01-set",
-   "name": "カポタスト カポ ワンタッチ ギター アコースティックギター 初心者 ピック ウクレレ エレキギター クラシックギター アコギ エレキ",
+   "name": "カポタスト カポ ワンタッチ ギター アコースティックギター エレキギター クラシックギター アコギ エレキ ウクレレ エレアコ ピック",
    "price": 1380,
    "url": "https://store.shopping.yahoo.co.jp/yukaiya/mus-25-01-set.html",
    "image": "https://item-shopping.c.yimg.jp/i/g/yukaiya_mus-25-01-set",
@@ -3436,7 +3436,7 @@
   {
    "imageId": "yukaiya_si-22-07",
    "code": "si-22-07",
-   "name": "爪切り ニッパー 高級 ケース付き つめきり 飛び散らない ゾンデ 飛び散り防止 手足用 ケース付き 贈り物 ギフト PKT3-2F",
+   "name": "爪切り ニッパー 巻き爪 高級 ケース付き つめきり 飛び散らない ゾンデ 飛び散り防止 手足用 ケース付き 贈り物 ギフト",
    "price": 1280,
    "url": "https://store.shopping.yahoo.co.jp/yukaiya/si-22-07.html",
    "image": "https://item-shopping.c.yimg.jp/i/g/yukaiya_si-22-07",
@@ -3521,7 +3521,7 @@
   {
    "imageId": "yukaiya_si-23-01-00set",
    "code": "si-23-01-00set",
-   "name": "メモ スタンド クリップ 12個セット カードスタンド メモスタンド カード立て メモクリップスタンド 卓上 かわいい PKT3-3F",
+   "name": "メモ スタンド クリップ 12個セット ゴールド カードスタンド メモスタンド カード立て メモクリップスタンド 卓上 メモホルダー かわいい おしゃれ",
    "price": 780,
    "url": "https://store.shopping.yahoo.co.jp/yukaiya/si-23-01-00set.html",
    "image": "https://item-shopping.c.yimg.jp/i/g/yukaiya_si-23-01-00set",
@@ -3941,6 +3941,40 @@
     "sha": "df3d2b30fb7d33e181c197db247b64a1d4ea6880",
     "size": 37461,
     "imageId": "yukaiya_si-24-03"
+   }
+  },
+  {
+   "imageId": "yukaiya_si-24-03-40set",
+   "code": "si-24-03-40set",
+   "name": "汗脇 パッド 脇汗防止パッド 直貼り ワキ汗 汗止め 汗取り シート 汗取りシート 消臭 汗ジミ防止 目立たない 脇汗対策 わき汗 わきが ワキガ 使い捨て",
+   "price": 2100,
+   "url": "https://store.shopping.yahoo.co.jp/yukaiya/si-24-03-40set.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/yukaiya_si-24-03-40set",
+   "yahooId": "yukaiya_si-24-03-40set",
+   "inStock": true,
+   "top": {
+    "key": "yukaiya_si-24-03-40set",
+    "path": "data/shop_1790831016327_9318/yahoo-top/si-24-03-40set.jpg",
+    "sha": "7b89e0c0eb939879c57e47611384c572a77e81b7",
+    "size": 42362,
+    "imageId": "yukaiya_si-24-03-40set"
+   }
+  },
+  {
+   "imageId": "yukaiya_si-24-03-60set",
+   "code": "si-24-03-60set",
+   "name": "汗脇 パッド 脇汗防止パッド 直貼り ワキ汗 汗止め 汗取り シート 汗取りシート 消臭 汗ジミ防止 目立たない 脇汗対策 わき汗 わきが ワキガ 使い捨て",
+   "price": 2700,
+   "url": "https://store.shopping.yahoo.co.jp/yukaiya/si-24-03-60set.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/yukaiya_si-24-03-60set",
+   "yahooId": "yukaiya_si-24-03-60set",
+   "inStock": true,
+   "top": {
+    "key": "yukaiya_si-24-03-60set",
+    "path": "data/shop_1790831016327_9318/yahoo-top/si-24-03-60set.jpg",
+    "sha": "6c463101e1e62c08f3fc190fa1daa59b57272566",
+    "size": 42459,
+    "imageId": "yukaiya_si-24-03-60set"
    }
   },
   {
@@ -4507,7 +4541,7 @@
   {
    "imageId": "yukaiya_si-26-05-1set",
    "code": "si-26-05-1set",
-   "name": "エイムリング スティック 保護リング シリコンリング プロコン PS5 PS4 Switch Proコン エイム コントローラー 保護 スティックカバー FPS エイムリング",
+   "name": "エイムリング スティック 保護リング シリコンリング PS5 PS4 Switch プロコン Proコン コントローラー スティックカバー FPS 削れ防止",
    "price": 780,
    "url": "https://store.shopping.yahoo.co.jp/yukaiya/si-26-05-1set.html",
    "image": "https://item-shopping.c.yimg.jp/i/g/yukaiya_si-26-05-1set",
@@ -4524,7 +4558,7 @@
   {
    "imageId": "yukaiya_si-26-05-2set",
    "code": "si-26-05-2set",
-   "name": "エイムリング スティック 保護リング シリコンリング プロコン PS5 PS4 Switch Proコン エイム コントローラー 保護 スティックカバー FPS エイムリング",
+   "name": "エイムリング スティック 保護リング シリコンリング PS5 PS4 Switch プロコン Proコン コントローラー スティックカバー FPS 削れ防止",
    "price": 1000,
    "url": "https://store.shopping.yahoo.co.jp/yukaiya/si-26-05-2set.html",
    "image": "https://item-shopping.c.yimg.jp/i/g/yukaiya_si-26-05-2set",
@@ -4711,7 +4745,7 @@
   {
    "imageId": "yukaiya_ss-22-03",
    "code": "ss-22-03",
-   "name": "シューズストラップ シューズバンド 靴 バンド 滑り止め 脱げ 防止 シューズベルト パンプスストラップ パンプスベルト サンダル レディース ダンス",
+   "name": "シューズストラップ シューズバンド 靴 バンド 滑り止め 脱げ 防止 シューズベルト パンプスストラップ パンプスベルト サンダル レディース ダンス リクルート",
    "price": 780,
    "url": "https://store.shopping.yahoo.co.jp/yukaiya/ss-22-03.html",
    "image": "https://item-shopping.c.yimg.jp/i/g/yukaiya_ss-22-03",
@@ -4728,7 +4762,7 @@
   {
    "imageId": "yukaiya_ss-22-03-8set",
    "code": "ss-22-03-8set",
-   "name": "シューズストラップ シューズバンド 靴 バンド 滑り止め 脱げ 防止 シューズベルト パンプスストラップ パンプスベルト サンダル レディース ダンス",
+   "name": "シューズストラップ シューズバンド 靴 バンド 滑り止め 脱げ 防止 シューズベルト パンプスストラップ パンプスベルト サンダル レディース ダンス リクルート",
    "price": 1580,
    "url": "https://store.shopping.yahoo.co.jp/yukaiya/ss-22-03-8set.html",
    "image": "https://item-shopping.c.yimg.jp/i/g/yukaiya_ss-22-03-8set",
