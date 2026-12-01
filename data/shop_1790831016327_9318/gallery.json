@@ -19898,7 +19898,8 @@
       ],
       "status": "active",
       "syncedAt": "2026-12-01T06:31:43.663Z",
-      "yahooTopSha": "4b0bc03f3c3d5ecfe46f5a0e8198cb5992650f5e"
+      "yahooTopSha": "4b0bc03f3c3d5ecfe46f5a0e8198cb5992650f5e",
+      "multi": true
     },
     {
       "id": "prod_1796106703663_8lvm9w",
@@ -19958,7 +19959,8 @@
       ],
       "status": "active",
       "syncedAt": "2026-12-01T06:31:43.663Z",
-      "yahooTopSha": "f21d6e69792919b05f98d2e0569d81c121c7b175"
+      "yahooTopSha": "f21d6e69792919b05f98d2e0569d81c121c7b175",
+      "multi": true
     }
   ],
   "materials": [],
