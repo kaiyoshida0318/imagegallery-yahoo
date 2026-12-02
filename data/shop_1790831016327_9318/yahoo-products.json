@@ -2,16 +2,16 @@
  "version": 1,
  "shopId": "shop_1790831016327_9318",
  "sellerId": "yukaiya",
- "fetchedAt": "2026-12-01T06:30:51.279Z",
+ "fetchedAt": "2026-12-02T09:21:26.527Z",
  "api": "ShoppingWebService V3 itemSearch",
  "method": "seller_id のみ",
- "totalAvailable": 374,
- "count": 374,
+ "totalAvailable": 379,
+ "count": 379,
  "skipped": 0,
  "truncated": false,
  "requests": 10,
  "topImages": {
-  "downloaded": 0,
+  "downloaded": 5,
   "reused": 374,
   "failed": 0
  },
@@ -2360,6 +2360,91 @@
     "sha": "e402820a25f8a7fae28280f8c20377812aa59d6a",
     "size": 47474,
     "imageId": "yukaiya_ih-21-04a"
+   }
+  },
+  {
+   "imageId": "yukaiya_ih-21-06-all",
+   "code": "ih-21-06-all",
+   "name": "かかとケア 4点セット かかとやすり かかとソックス かかとクリーム 角質リムーバー 角質除去 角質ケア かかと削り 保湿 尿素 足裏",
+   "price": 4380,
+   "url": "https://store.shopping.yahoo.co.jp/yukaiya/ih-21-06-all.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/yukaiya_ih-21-06-all",
+   "yahooId": "yukaiya_ih-21-06-all",
+   "inStock": true,
+   "top": {
+    "key": "yukaiya_ih-21-06-all",
+    "path": "data/shop_1790831016327_9318/yahoo-top/ih-21-06-all.jpg",
+    "sha": "794bf806c26cc88235b4d4f6d11d0aab60c94741",
+    "size": 84036,
+    "imageId": "yukaiya_ih-21-06-all"
+   }
+  },
+  {
+   "imageId": "yukaiya_ih-21-06-set0",
+   "code": "ih-21-06-set0",
+   "name": "かかとやすり ガラス かかと 角質除去 角質ケア 角質削り ガラス製 足の裏 足裏 ガサガサ かかと削り かかと磨き かかとケア 踵やすり かかと やすり",
+   "price": 1000,
+   "url": "https://store.shopping.yahoo.co.jp/yukaiya/ih-21-06-set0.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/yukaiya_ih-21-06-set0",
+   "yahooId": "yukaiya_ih-21-06-set0",
+   "inStock": true,
+   "top": {
+    "key": "yukaiya_ih-21-06-set0",
+    "path": "data/shop_1790831016327_9318/yahoo-top/ih-21-06-set0.jpg",
+    "sha": "c2b60ec428a908612f8cdb5977f554583cbb8780",
+    "size": 49500,
+    "imageId": "yukaiya_ih-21-06-set0"
+   }
+  },
+  {
+   "imageId": "yukaiya_ih-21-06-set2",
+   "code": "ih-21-06-set2",
+   "name": "かかとやすり かかとソックス セット 角質除去 角質ケア かかと削り ガラス製 靴下 保湿 かかとケア 角質削り 足裏 ひび割れ",
+   "price": 2000,
+   "url": "https://store.shopping.yahoo.co.jp/yukaiya/ih-21-06-set2.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/yukaiya_ih-21-06-set2",
+   "yahooId": "yukaiya_ih-21-06-set2",
+   "inStock": true,
+   "top": {
+    "key": "yukaiya_ih-21-06-set2",
+    "path": "data/shop_1790831016327_9318/yahoo-top/ih-21-06-set2.jpg",
+    "sha": "c7ae8ff35974ed8f1af4636e99d2519d8d47e8de",
+    "size": 63273,
+    "imageId": "yukaiya_ih-21-06-set2"
+   }
+  },
+  {
+   "imageId": "yukaiya_ih-21-06-set3",
+   "code": "ih-21-06-set3",
+   "name": "かかとやすり かかとクリーム セット ガラス製 尿素 保湿 角質除去 角質ケア かかと削り ひび割れ 角質削り 足裏 ガサガサ かかとケア",
+   "price": 2280,
+   "url": "https://store.shopping.yahoo.co.jp/yukaiya/ih-21-06-set3.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/yukaiya_ih-21-06-set3",
+   "yahooId": "yukaiya_ih-21-06-set3",
+   "inStock": true,
+   "top": {
+    "key": "yukaiya_ih-21-06-set3",
+    "path": "data/shop_1790831016327_9318/yahoo-top/ih-21-06-set3.jpg",
+    "sha": "9a55d38b5b93b651a27e14de251d13a1fe4ab4e5",
+    "size": 60780,
+    "imageId": "yukaiya_ih-21-06-set3"
+   }
+  },
+  {
+   "imageId": "yukaiya_ih-21-06-set4",
+   "code": "ih-21-06-set4",
+   "name": "かかとやすり 角質リムーバー セット ガラス製 かかと削り 角質除去 角質ケア 角質削り 足裏 角質取り 魚の目 かかとケア ひび割れ",
+   "price": 2280,
+   "url": "https://store.shopping.yahoo.co.jp/yukaiya/ih-21-06-set4.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/yukaiya_ih-21-06-set4",
+   "yahooId": "yukaiya_ih-21-06-set4",
+   "inStock": true,
+   "top": {
+    "key": "yukaiya_ih-21-06-set4",
+    "path": "data/shop_1790831016327_9318/yahoo-top/ih-21-06-set4.jpg",
+    "sha": "921349c186d23346d1a3adbf75ab26a41e86f29e",
+    "size": 68007,
+    "imageId": "yukaiya_ih-21-06-set4"
    }
   },
   {
