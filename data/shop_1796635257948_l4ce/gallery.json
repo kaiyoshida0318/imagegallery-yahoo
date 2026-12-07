@@ -1,0 +1,62 @@
+{
+  "products": [],
+  "materials": [],
+  "boosts": [],
+  "tags": [
+    {
+      "id": "tag_1796635303314_0_e44w",
+      "name": "疑問？",
+      "color": "gray",
+      "createdAt": "2026-12-07T09:21:43.314Z"
+    },
+    {
+      "id": "tag_1796635303314_1_hgpy",
+      "name": "どーん",
+      "color": "red",
+      "createdAt": "2026-12-07T09:21:43.314Z"
+    },
+    {
+      "id": "tag_1796635303314_2_pz1m",
+      "name": "重要補足",
+      "color": "indigo",
+      "createdAt": "2026-12-07T09:21:43.314Z"
+    },
+    {
+      "id": "tag_reason_1796635303313_u5we",
+      "name": "◯◯個の理由",
+      "color": "purple",
+      "createdAt": "2026-12-07T09:21:43.314Z"
+    },
+    {
+      "id": "tag_1796635303314_4_n52x",
+      "name": "POINT",
+      "color": "green",
+      "createdAt": "2026-12-07T09:21:43.314Z"
+    },
+    {
+      "id": "tag_1796635303314_5_h3bx",
+      "name": "DETAIL",
+      "color": "orange",
+      "createdAt": "2026-12-07T09:21:43.314Z"
+    },
+    {
+      "id": "tag_1796635303314_6_lfss",
+      "name": "セット販売",
+      "color": "amber",
+      "createdAt": "2026-12-07T09:21:43.314Z"
+    },
+    {
+      "id": "tag_1796635303314_7_ws1v",
+      "name": "POINT部分",
+      "color": "blue",
+      "createdAt": "2026-12-07T09:21:43.314Z"
+    },
+    {
+      "id": "tag_fav_1796635303313_2pdn",
+      "name": "お気に入り",
+      "color": "pink",
+      "createdAt": "2026-12-07T09:21:43.313Z"
+    }
+  ],
+  "yahooThumbs": []
+}
