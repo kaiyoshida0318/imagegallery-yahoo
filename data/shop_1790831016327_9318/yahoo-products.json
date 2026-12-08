@@ -2,7 +2,7 @@
  "version": 1,
  "shopId": "shop_1790831016327_9318",
  "sellerId": "yukaiya",
- "fetchedAt": "2026-12-02T09:21:26.527Z",
+ "fetchedAt": "2026-12-08T05:22:23.702Z",
  "api": "ShoppingWebService V3 itemSearch",
  "method": "seller_id のみ",
  "totalAvailable": 379,
@@ -11,8 +11,8 @@
  "truncated": false,
  "requests": 10,
  "topImages": {
-  "downloaded": 5,
-  "reused": 374,
+  "downloaded": 0,
+  "reused": 379,
   "failed": 0
  },
  "items": [
@@ -1940,7 +1940,7 @@
   {
    "imageId": "yukaiya_foot-23-04-1set",
    "code": "foot-23-04-1set",
-   "name": "靴ずれ防止テープ 透明 足裏 かかと 靴擦れ 防止 予防 かかと 踵 テープ クッション 防水 伸縮性抜群 柔軟性 足指 手 膝 肘 保護",
+   "name": "【複数購入で最大半額！】靴ずれ防止テープ 靴擦れ 防止 予防 かかと 踵 足裏 足指 透明 テープ クッション 防水 伸縮性抜群 柔軟性",
    "price": 780,
    "url": "https://store.shopping.yahoo.co.jp/yukaiya/foot-23-04-1set.html",
    "image": "https://item-shopping.c.yimg.jp/i/g/yukaiya_foot-23-04-1set",
@@ -1957,7 +1957,7 @@
   {
    "imageId": "yukaiya_foot-23-04-2set",
    "code": "foot-23-04-2set",
-   "name": "靴ずれ防止テープ 透明 足裏 かかと 靴擦れ 防止 予防 かかと 踵 テープ クッション 防水 伸縮性抜群 柔軟性 足指 手 膝 肘 保護",
+   "name": "【複数購入で最大半額！】靴ずれ防止テープ 靴擦れ 防止 予防 かかと 踵 足裏 足指 透明 テープ クッション 防水 伸縮性抜群 柔軟性",
    "price": 1280,
    "url": "https://store.shopping.yahoo.co.jp/yukaiya/foot-23-04-2set.html",
    "image": "https://item-shopping.c.yimg.jp/i/g/yukaiya_foot-23-04-2set",
@@ -1974,7 +1974,7 @@
   {
    "imageId": "yukaiya_foot-23-04-3set",
    "code": "foot-23-04-3set",
-   "name": "靴ずれ防止テープ 透明 足裏 かかと 靴擦れ 防止 予防 かかと 踵 テープ クッション 防水 伸縮性抜群 柔軟性 足指 手 膝 肘 保護",
+   "name": "【複数購入で最大半額！】靴ずれ防止テープ 靴擦れ 防止 予防 かかと 踵 足裏 足指 透明 テープ クッション 防水 伸縮性抜群 柔軟性",
    "price": 1670,
    "url": "https://store.shopping.yahoo.co.jp/yukaiya/foot-23-04-3set.html",
    "image": "https://item-shopping.c.yimg.jp/i/g/yukaiya_foot-23-04-3set",
@@ -1991,7 +1991,7 @@
   {
    "imageId": "yukaiya_foot-23-04-4set",
    "code": "foot-23-04-4set",
-   "name": "靴ずれ防止テープ 透明 足裏 かかと 靴擦れ 防止 予防 かかと 踵 テープ クッション 防水 伸縮性抜群 柔軟性 足指 手 膝 肘 保護",
+   "name": "【複数購入で最大半額！】靴ずれ防止テープ 靴擦れ 防止 予防 かかと 踵 足裏 足指 透明 テープ クッション 防水 伸縮性抜群 柔軟性",
    "price": 2060,
    "url": "https://store.shopping.yahoo.co.jp/yukaiya/foot-23-04-4set.html",
    "image": "https://item-shopping.c.yimg.jp/i/g/yukaiya_foot-23-04-4set",
@@ -2110,7 +2110,7 @@
   {
    "imageId": "yukaiya_gar-25-01",
    "code": "gar-25-01",
-   "name": "GARMIN ガーミン ベルト 交換 バンド スマートウォッチ シリコン ForeAthlete 735 XTJ 630J 620J 235J 230J 220J フォアアスリート フォアランナー スポーツ",
+   "name": "GARMIN ガーミン ベルト 交換 バンド シリコン ForeAthlete 735 XTJ 630J 620J 235J 230J 220J Approach S20 S5 S6 forerunner",
    "price": 880,
    "url": "https://store.shopping.yahoo.co.jp/yukaiya/gar-25-01.html",
    "image": "https://item-shopping.c.yimg.jp/i/g/yukaiya_gar-25-01",
@@ -2127,7 +2127,7 @@
   {
    "imageId": "yukaiya_gar-25-01-cab",
    "code": "gar-25-01-cab",
-   "name": "GARMIN ガーミン ベルト 交換 バンド スマートウォッチ シリコン ForeAthlete 735 XTJ 630J 620J 235J 230J 220J フォアアスリート フォアランナー スポーツ",
+   "name": "GARMIN ガーミン ベルト 交換 バンド シリコン ForeAthlete 735 XTJ 630J 620J 235J 230J 220J Approach S20 S5 S6 forerunner",
    "price": 1380,
    "url": "https://store.shopping.yahoo.co.jp/yukaiya/gar-25-01-cab.html",
    "image": "https://item-shopping.c.yimg.jp/i/g/yukaiya_gar-25-01-cab",
@@ -2144,7 +2144,7 @@
   {
    "imageId": "yukaiya_gar-25-01-cab-tg",
    "code": "gar-25-01-cab-tg",
-   "name": "GARMIN ガーミン ベルト 交換 バンド スマートウォッチ シリコン ForeAthlete 735 XTJ 630J 620J 235J 230J 220J フォアアスリート フォアランナー スポーツ",
+   "name": "GARMIN ガーミン ベルト 交換 バンド シリコン ForeAthlete 735 XTJ 630J 620J 235J 230J 220J Approach S20 S5 S6 forerunner",
    "price": 1480,
    "url": "https://store.shopping.yahoo.co.jp/yukaiya/gar-25-01-cab-tg.html",
    "image": "https://item-shopping.c.yimg.jp/i/g/yukaiya_gar-25-01-cab-tg",
@@ -2161,7 +2161,7 @@
   {
    "imageId": "yukaiya_gar-25-01-tg",
    "code": "gar-25-01-tg",
-   "name": "GARMIN ガーミン ベルト 交換 バンド スマートウォッチ シリコン ForeAthlete 735 XTJ 630J 620J 235J 230J 220J フォアアスリート フォアランナー スポーツ",
+   "name": "GARMIN ガーミン ベルト 交換 バンド シリコン ForeAthlete 735 XTJ 630J 620J 235J 230J 220J Approach S20 S5 S6 forerunner",
    "price": 980,
    "url": "https://store.shopping.yahoo.co.jp/yukaiya/gar-25-01-tg.html",
    "image": "https://item-shopping.c.yimg.jp/i/g/yukaiya_gar-25-01-tg",
@@ -2178,7 +2178,7 @@
   {
    "imageId": "yukaiya_gar-25-02",
    "code": "gar-25-02",
-   "name": "ARMIN ガーミン ベルト 交換 バンド スマートウォッチ シリコン vivoactive 5 Forerunner 55 645 158 165 foreathlete 230J 245 245j 245M 735 630J 620J 235J",
+   "name": "GARMIN ガーミン ベルト 交換 バンド シリコン vivoactive 5 Forerunner 55 645 158 165 foreathlete 230J 245 245j 245M 735 630J 620J 235J 220J",
    "price": 1280,
    "url": "https://store.shopping.yahoo.co.jp/yukaiya/gar-25-02.html",
    "image": "https://item-shopping.c.yimg.jp/i/g/yukaiya_gar-25-02",
@@ -2195,7 +2195,7 @@
   {
    "imageId": "yukaiya_gar-25-02-set",
    "code": "gar-25-02-set",
-   "name": "ARMIN ガーミン ベルト 交換 バンド スマートウォッチ シリコン vivoactive 5 Forerunner 55 645 158 165 foreathlete 230J 245 245j 245M 735 630J 620J 235J",
+   "name": "GARMIN ガーミン ベルト 交換 バンド シリコン vivoactive 5 Forerunner 55 645 158 165 foreathlete 230J 245 245j 245M 735 630J 620J 235J 220J",
    "price": 1780,
    "url": "https://store.shopping.yahoo.co.jp/yukaiya/gar-25-02-set.html",
    "image": "https://item-shopping.c.yimg.jp/i/g/yukaiya_gar-25-02-set",
@@ -2212,7 +2212,7 @@
   {
    "imageId": "yukaiya_gar-25-03",
    "code": "gar-25-03",
-   "name": "Garmin Fenix 交換 ベルト バンド スマートウォッチ シリコン Fenix 7 Approach S62 ForeAthlete Forerunner 935J Fenix 6 Pro Fenix 6 Sapphire Fenix 6",
+   "name": "Garmin Fenix 交換 ベルト バンド シリコン スマートウォッチ Fenix 7 6 Pro 6 Sapphire 6 5 Plus 5 Approach S62 20mm 22mm 26mm",
    "price": 1380,
    "url": "https://store.shopping.yahoo.co.jp/yukaiya/gar-25-03.html",
    "image": "https://item-shopping.c.yimg.jp/i/g/yukaiya_gar-25-03",
@@ -2229,7 +2229,7 @@
   {
    "imageId": "yukaiya_gar-25-03-set",
    "code": "gar-25-03-set",
-   "name": "Garmin Fenix 交換 ベルト バンド スマートウォッチ シリコン Fenix 7 Approach S62 ForeAthlete Forerunner 935J Fenix 6 Pro Fenix 6 Sapphire Fenix 6",
+   "name": "Garmin Fenix 交換 ベルト バンド シリコン スマートウォッチ Fenix 7 6 Pro 6 Sapphire 6 5 Plus 5 Approach S62 20mm 22mm 26mm",
    "price": 1880,
    "url": "https://store.shopping.yahoo.co.jp/yukaiya/gar-25-03-set.html",
    "image": "https://item-shopping.c.yimg.jp/i/g/yukaiya_gar-25-03-set",
@@ -2315,7 +2315,7 @@
    "imageId": "yukaiya_ih-21-02",
    "code": "ih-21-02",
    "name": "【３足セットでネット付き】かかとソックス かかと 靴下 かかとケア 保湿 かかと保護 かかとサポーター ひび割れ対策 角質ケア ガサガサ",
-   "price": 1000,
+   "price": 1080,
    "url": "https://store.shopping.yahoo.co.jp/yukaiya/ih-21-02.html",
    "image": "https://item-shopping.c.yimg.jp/i/g/yukaiya_ih-21-02",
    "yahooId": "yukaiya_ih-21-02",
@@ -3844,7 +3844,7 @@
   {
    "imageId": "yukaiya_si-23-09",
    "code": "si-23-09",
-   "name": "電子 ホイッスル 大音量 笛 防災 熊よけグッズ 体育 サッカー バスケットボール 水泳 スポーツ グラウンド 体育用品 警笛 機器 用具 備品 PKT3-2F",
+   "name": "【熊対策・防災の備えに！】電子 ホイッスル 笛 防災グッズ 熊よけグッズ レフェリー サッカー バスケットボール 水泳 スポーツ 警笛 体育用品",
    "price": 1600,
    "url": "https://store.shopping.yahoo.co.jp/yukaiya/si-23-09.html",
    "image": "https://item-shopping.c.yimg.jp/i/g/yukaiya_si-23-09",
@@ -3861,7 +3861,7 @@
   {
    "imageId": "yukaiya_si-23-09-hue",
    "code": "si-23-09-hue",
-   "name": "電子 ホイッスル 大音量 笛 防災熊よけグッズ 体育 サッカー バスケットボール 水泳 スポーツグラウンド 体育用品 警笛 機器用具 備品 PKT3-2F",
+   "name": "【熊対策・防災の備えに！】電子 ホイッスル 笛 防災グッズ 熊よけグッズ レフェリー サッカー バスケットボール 水泳 スポーツ 警笛 体育用品",
    "price": 2100,
    "url": "https://store.shopping.yahoo.co.jp/yukaiya/si-23-09-hue.html",
    "image": "https://item-shopping.c.yimg.jp/i/g/yukaiya_si-23-09-hue",
@@ -4121,7 +4121,7 @@
    "url": "https://store.shopping.yahoo.co.jp/yukaiya/si-24-01.html",
    "image": "https://item-shopping.c.yimg.jp/i/g/yukaiya_si-24-01",
    "yahooId": "yukaiya_si-24-01",
-   "inStock": true,
+   "inStock": false,
    "top": {
     "key": "yukaiya_si-24-01",
     "path": "data/shop_1790831016327_9318/yahoo-top/si-24-01.jpg",
@@ -4150,7 +4150,7 @@
   {
    "imageId": "yukaiya_si-24-03",
    "code": "si-24-03",
-   "name": "脇汗防止パッド 脇汗パッド 汗脇パッド 汗取りパッド 脇汗対策 汗とり 対策 インナー わき汗 わき汗対策 脇汗ブロック 布-4F",
+   "name": "【複数購入で最大半額！】汗脇 パッド 脇汗防止パッド 直貼り ワキ汗 汗取りシート 汗止め 汗ジミ防止 消臭 目立たない 使い捨て レディース メンズ",
    "price": 1200,
    "url": "https://store.shopping.yahoo.co.jp/yukaiya/si-24-03.html",
    "image": "https://item-shopping.c.yimg.jp/i/g/yukaiya_si-24-03",
@@ -4167,7 +4167,7 @@
   {
    "imageId": "yukaiya_si-24-03-40set",
    "code": "si-24-03-40set",
-   "name": "汗脇 パッド 脇汗防止パッド 直貼り ワキ汗 汗止め 汗取り シート 汗取りシート 消臭 汗ジミ防止 目立たない 脇汗対策 わき汗 わきが ワキガ 使い捨て",
+   "name": "【複数購入で最大半額！】汗脇 パッド 脇汗防止パッド 直貼り ワキ汗 汗取りシート 汗止め 汗ジミ防止 消臭 目立たない 使い捨て レディース メンズ",
    "price": 2100,
    "url": "https://store.shopping.yahoo.co.jp/yukaiya/si-24-03-40set.html",
    "image": "https://item-shopping.c.yimg.jp/i/g/yukaiya_si-24-03-40set",
@@ -4184,7 +4184,7 @@
   {
    "imageId": "yukaiya_si-24-03-60set",
    "code": "si-24-03-60set",
-   "name": "汗脇 パッド 脇汗防止パッド 直貼り ワキ汗 汗止め 汗取り シート 汗取りシート 消臭 汗ジミ防止 目立たない 脇汗対策 わき汗 わきが ワキガ 使い捨て",
+   "name": "【複数購入で最大半額！】汗脇 パッド 脇汗防止パッド 直貼り ワキ汗 汗取りシート 汗止め 汗ジミ防止 消臭 目立たない 使い捨て レディース メンズ",
    "price": 2700,
    "url": "https://store.shopping.yahoo.co.jp/yukaiya/si-24-03-60set.html",
    "image": "https://item-shopping.c.yimg.jp/i/g/yukaiya_si-24-03-60set",
