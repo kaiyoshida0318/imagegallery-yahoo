@@ -21775,7 +21775,8 @@
       ],
       "status": "active",
       "syncedAt": "2026-12-22T03:11:45.078Z",
-      "yahooTopSha": "aa76b5e2a0dd6b2ed11f4c1ff59f50493640924b"
+      "yahooTopSha": "aa76b5e2a0dd6b2ed11f4c1ff59f50493640924b",
+      "multi": true
     },
     {
       "id": "prod_1797909105079_dljkal",
@@ -21805,7 +21806,8 @@
       ],
       "status": "active",
       "syncedAt": "2026-12-22T03:11:45.078Z",
-      "yahooTopSha": "b832b0d8249d83dd1a955dfdd6f0165040e55c10"
+      "yahooTopSha": "b832b0d8249d83dd1a955dfdd6f0165040e55c10",
+      "multi": true
     },
     {
       "id": "prod_1797909105079_hgcxvd",
@@ -21865,7 +21867,8 @@
       ],
       "status": "active",
       "syncedAt": "2026-12-22T03:11:45.078Z",
-      "yahooTopSha": "e6e2a4098ca569c32f47d10c37a818c32b91831b"
+      "yahooTopSha": "e6e2a4098ca569c32f47d10c37a818c32b91831b",
+      "multi": true
     },
     {
       "id": "prod_1797909105079_zepsw1",
@@ -21895,7 +21898,8 @@
       ],
       "status": "active",
       "syncedAt": "2026-12-22T03:11:45.078Z",
-      "yahooTopSha": "2d0cc52bfecab58eb4790af7896c51b2ee239740"
+      "yahooTopSha": "2d0cc52bfecab58eb4790af7896c51b2ee239740",
+      "multi": true
     },
     {
       "id": "prod_1797909105079_6wtsei",
@@ -21925,7 +21929,8 @@
       ],
       "status": "active",
       "syncedAt": "2026-12-22T03:11:45.078Z",
-      "yahooTopSha": "c20a809670c48569818ad68af8289929feca1025"
+      "yahooTopSha": "c20a809670c48569818ad68af8289929feca1025",
+      "multi": true
     },
     {
       "id": "prod_1797909105079_bmyj9o",
@@ -21955,7 +21960,8 @@
       ],
       "status": "active",
       "syncedAt": "2026-12-22T03:11:45.078Z",
-      "yahooTopSha": "b42e4205c553fd430417c5e817a041a3cb818fca"
+      "yahooTopSha": "b42e4205c553fd430417c5e817a041a3cb818fca",
+      "multi": true
     },
     {
       "id": "prod_1797909105079_ic4uv4",
@@ -21985,7 +21991,8 @@
       ],
       "status": "active",
       "syncedAt": "2026-12-22T03:11:45.078Z",
-      "yahooTopSha": "a8140a8084a17a67349bc4b04da59ca222c02020"
+      "yahooTopSha": "a8140a8084a17a67349bc4b04da59ca222c02020",
+      "multi": true
     },
     {
       "id": "prod_1797909105079_ibfwn2",
@@ -22015,7 +22022,8 @@
       ],
       "status": "active",
       "syncedAt": "2026-12-22T03:11:45.078Z",
-      "yahooTopSha": "7a21e24cce7a107e9d9e25f19b7ea50977d3903d"
+      "yahooTopSha": "7a21e24cce7a107e9d9e25f19b7ea50977d3903d",
+      "multi": true
     },
     {
       "id": "prod_1797909105079_au7ho8",
@@ -22045,7 +22053,8 @@
       ],
       "status": "active",
       "syncedAt": "2026-12-22T03:11:45.078Z",
-      "yahooTopSha": "42589da9a1728673c1793de5532e2cedd9a9d758"
+      "yahooTopSha": "42589da9a1728673c1793de5532e2cedd9a9d758",
+      "multi": true
     },
     {
       "id": "prod_1797909105079_tkrrk6",
@@ -22075,7 +22084,8 @@
       ],
       "status": "active",
       "syncedAt": "2026-12-22T03:11:45.078Z",
-      "yahooTopSha": "806be73fe75052e92276d5b7eb2845cbff0f9df5"
+      "yahooTopSha": "806be73fe75052e92276d5b7eb2845cbff0f9df5",
+      "multi": true
     },
     {
       "id": "prod_1797909105079_5zwoj4",
@@ -22105,7 +22115,8 @@
       ],
       "status": "active",
       "syncedAt": "2026-12-22T03:11:45.078Z",
-      "yahooTopSha": "871a5ea82275fcfa87575b4aa53f63080e2e1e27"
+      "yahooTopSha": "871a5ea82275fcfa87575b4aa53f63080e2e1e27",
+      "multi": true
     },
     {
       "id": "prod_1797909105079_sk3jtr",
@@ -22165,7 +22176,8 @@
       ],
       "status": "active",
       "syncedAt": "2026-12-22T03:11:45.078Z",
-      "yahooTopSha": "fe42e8066b8d935e0c4023c3b596ffba99d613f3"
+      "yahooTopSha": "fe42e8066b8d935e0c4023c3b596ffba99d613f3",
+      "multi": true
     },
     {
       "id": "prod_1797909105079_qrmg14",
@@ -22195,7 +22207,8 @@
       ],
       "status": "active",
       "syncedAt": "2026-12-22T03:11:45.078Z",
-      "yahooTopSha": "e6f24e99b55949c97c6d65b1c258581a1f203c2d"
+      "yahooTopSha": "e6f24e99b55949c97c6d65b1c258581a1f203c2d",
+      "multi": true
     },
     {
       "id": "prod_1797909105079_d7dhap",
@@ -22225,7 +22238,8 @@
       ],
       "status": "active",
       "syncedAt": "2026-12-22T03:11:45.078Z",
-      "yahooTopSha": "2d738f9cd1b9412563de93bbb7e01e36fae0531b"
+      "yahooTopSha": "2d738f9cd1b9412563de93bbb7e01e36fae0531b",
+      "multi": true
     },
     {
       "id": "prod_1797909105079_a6pjt4",
@@ -22255,7 +22269,8 @@
       ],
       "status": "active",
       "syncedAt": "2026-12-22T03:11:45.078Z",
-      "yahooTopSha": "5164618f7363c07c077ba7af22f200b45ec9b237"
+      "yahooTopSha": "5164618f7363c07c077ba7af22f200b45ec9b237",
+      "multi": true
     },
     {
       "id": "prod_1797909105079_q2mx5a",
@@ -22285,7 +22300,8 @@
       ],
       "status": "active",
       "syncedAt": "2026-12-22T03:11:45.078Z",
-      "yahooTopSha": "5a743b6ff18372820913e48f5f3e703502e078e5"
+      "yahooTopSha": "5a743b6ff18372820913e48f5f3e703502e078e5",
+      "multi": true
     },
     {
       "id": "prod_1797909105079_p6dtwm",
@@ -22315,7 +22331,8 @@
       ],
       "status": "active",
       "syncedAt": "2026-12-22T03:11:45.078Z",
-      "yahooTopSha": "774f8fa8d169f2cf6d95cc7a1a63174f66b5d0b8"
+      "yahooTopSha": "774f8fa8d169f2cf6d95cc7a1a63174f66b5d0b8",
+      "multi": true
     },
     {
       "id": "prod_1797909105079_tt3c5w",
@@ -22375,7 +22392,8 @@
       ],
       "status": "active",
       "syncedAt": "2026-12-22T03:11:45.078Z",
-      "yahooTopSha": "65b8ccad769b1b7eb0585873dc15456bf07bd51d"
+      "yahooTopSha": "65b8ccad769b1b7eb0585873dc15456bf07bd51d",
+      "multi": true
     },
     {
       "id": "prod_1797909105079_yrqk2n",
@@ -22405,7 +22423,8 @@
       ],
       "status": "active",
       "syncedAt": "2026-12-22T03:11:45.078Z",
-      "yahooTopSha": "b02cce9a668d9a4c4478faca5a38b2e0b6b08b9c"
+      "yahooTopSha": "b02cce9a668d9a4c4478faca5a38b2e0b6b08b9c",
+      "multi": true
     },
     {
       "id": "prod_1797909105079_16ikw8",
@@ -22465,7 +22484,8 @@
       ],
       "status": "active",
       "syncedAt": "2026-12-22T03:11:45.078Z",
-      "yahooTopSha": "0297eedf1a30a9a257cc5dc355d7331a435aaa70"
+      "yahooTopSha": "0297eedf1a30a9a257cc5dc355d7331a435aaa70",
+      "multi": true
     },
     {
       "id": "prod_1797909105079_z1tgnj",
@@ -22495,7 +22515,8 @@
       ],
       "status": "active",
       "syncedAt": "2026-12-22T03:11:45.078Z",
-      "yahooTopSha": "95ab7700c39c32884ad449a1fa852387b897baaf"
+      "yahooTopSha": "95ab7700c39c32884ad449a1fa852387b897baaf",
+      "multi": true
     },
     {
       "id": "prod_1797909105079_anwlpa",
@@ -22525,7 +22546,8 @@
       ],
       "status": "active",
       "syncedAt": "2026-12-22T03:11:45.078Z",
-      "yahooTopSha": "8e4c60c1634e553c7328473d57311a8fe2207995"
+      "yahooTopSha": "8e4c60c1634e553c7328473d57311a8fe2207995",
+      "multi": true
     },
     {
       "id": "prod_1797909105079_keivbr",
@@ -22555,7 +22577,8 @@
       ],
       "status": "active",
       "syncedAt": "2026-12-22T03:11:45.078Z",
-      "yahooTopSha": "b3cf5e5b069df77b29443e7d6075ad44d699961c"
+      "yahooTopSha": "b3cf5e5b069df77b29443e7d6075ad44d699961c",
+      "multi": true
     }
   ],
   "materials": [],
